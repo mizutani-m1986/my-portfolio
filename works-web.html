@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Design | MIZUTANI MAKI Portfolio</title>
+  <meta name="description"
+    content="水谷真希のWebデザイン制作実績。リクルートサイト、ECサイト、SNS広告バナーなど、ユーザーに伝わる情報設計とビジュアル表現を意識した作品をご紹介します。">
+  <meta name="author" content="MIZUTANI MAKI">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Web Design | MIZUTANI MAKI Portfolio">
+  <meta property="og:description"
+    content="水谷真希のWebデザイン制作実績。リクルートサイト、ECサイト、SNS広告バナーなど、ユーザーに伝わる情報設計とビジュアル表現を意識した作品をご紹介します。">
+  <meta property="og:url" content="https://portfolio-waterm1986.vercel.app/works-web.html">
+  <meta property="og:image" content="https://portfolio-waterm1986.vercel.app/images/top/top-works-web.webp">
+  <meta property="og:site_name" content="MIZUTANI MAKI Portfolio">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Web Design | MIZUTANI MAKI Portfolio">
+  <meta name="twitter:description" content="水谷真希のWebデザイン制作実績。リクルートサイト・バナーデザインの作品をご紹介します。">
+  <meta name="twitter:image" content="https://portfolio-waterm1986.vercel.app/images/top/top-works-web.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@900&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap"
+    rel="stylesheet">
+  <link rel="icon" href="images/top/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/top/favicon-32x32.png">
+  <link rel="apple-touch-icon" href="images/top/favicon-apple.png">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/work.css">
+</head>
+
+<body>
+
+  <!-- SCROLL INDICATOR -->
+  <div class="scroll-indicator">
+    <svg class="scroll-indicator__svg" viewBox="0 0 110 110" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <path id="scroll-circle" d="M 55,55 m -38,0 a 38,38 0 1,1 76,0 a 38,38 0 1,1 -76,0" />
+      </defs>
+      <text font-family="'Montserrat',sans-serif" font-weight="900" font-size="8.5" fill="#2e2e2e">
+        <textPath href="#scroll-circle" textLength="238.76" lengthAdjust="spacing">SCROLL・SCROLL・SCROLL・SCROLL・
+        </textPath>
+      </text>
+    </svg>
+    <svg class="scroll-indicator__arrow" viewBox="0 0 12 8" xmlns="http://www.w3.org/2000/svg">
+      <polygon points="6,8 0,0 12,0" fill="#2e2e2e" />
+    </svg>
+  </div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header">
+    <div class="inner">
+      <p class="header__logo"><a href="index.html" style="text-decoration:none;color:inherit;">MIZUTANI MAKI</a></p>
+      <nav class="gnav" id="gnav">
+        <ul class="gnav__list">
+          <li class="gnav__item">
+            <a href="index.html#works">
+              <span class="gnav__flip">
+                <span class="gnav__en">WORKS</span>
+                <span class="gnav__ja">制作実績</span>
+              </span>
+            </a>
+          </li>
+          <li class="gnav__item">
+            <a href="index.html#about">
+              <span class="gnav__flip">
+                <span class="gnav__en">ABOUT ME</span>
+                <span class="gnav__ja">自己紹介</span>
+              </span>
+            </a>
+          </li>
+          <li class="gnav__item">
+            <a href="index.html#skill">
+              <span class="gnav__flip">
+                <span class="gnav__en">SKILL</span>
+                <span class="gnav__ja">得意なこと</span>
+              </span>
+            </a>
+          </li>
+          <li class="gnav__item">
+            <a href="index.html#contact">
+              <span class="gnav__flip">
+                <span class="gnav__en">CONTACT</span>
+                <span class="gnav__ja">お問い合わせ</span>
+              </span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+      <button class="hamburger" id="hamburgerBtn" aria-label="メニューを開く">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <article class="work-detail">
+      <div class="inner">
+
+        <!-- パンくずリスト -->
+        <nav class="breadcrumb">
+          <a href="index.html">HOME</a>
+          <span>/</span>
+          <a href="index.html#works">WORKS</a>
+          <span>/</span>
+          <span>Web Design</span>
+        </nav>
+
+        <!-- ページタイトル -->
+        <div class="page-title">
+          <span class="page-title__en">WEB DESIGN</span>
+          <span class="page-title__ja">WEBサイト・バナー</span>
+        </div>
+
+        <!-- ========================================
+             作品1：求人・リクルートサイト
+        ======================================== -->
+        <div class="work-layout" id="work1">
+          <!-- 左：ギャラリー（スクロールアニメ） -->
+          <div class="work-gallery">
+            <div class="work-gallery__main">
+
+              <button class="work-gallery__btn work-gallery__btn--prev" data-gallery="1" aria-label="前の画像">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="15 18 9 12 15 6" />
+                </svg>
+              </button>
+
+              <!-- スクロールアニメ用ラッパー -->
+              <div class="work-gallery__main-img">
+                <a href="https://ryunosuke.web.fc2.com/cc-test" target="_blank" rel="noopener"
+                  class="work-gallery__site-link">
+                  <img src="images/web/web-siteA-01.webp" alt="リクルートサイト" id="mainImg1">
+                  <span class="work-gallery__site-overlay">サイトを見る <svg xmlns="http://www.w3.org/2000/svg" width="16"
+                      height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                      stroke-linecap="round" stroke-linejoin="round"
+                      style="display:inline-block;vertical-align:middle;">
+                      <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                      <polyline points="15 3 21 3 21 9" />
+                      <line x1="10" y1="14" x2="21" y2="3" />
+                    </svg></span>
+                </a>
+              </div>
+
+              <button class="work-gallery__btn work-gallery__btn--next" data-gallery="1" aria-label="次の画像">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="9 18 15 12 9 6" />
+                </svg>
+              </button>
+            </div>
+
+            <!-- サムネイル 4枚 -->
+            <div class="work-gallery__thumbs" id="thumbs1">
+              <button class="work-gallery__thumb is-active" data-gallery="1" data-index="0" data-scroll="false">
+                <img src="images/web/web-siteA-01.webp" alt="リクルートサイト01">
+              </button>
+              <button class="work-gallery__thumb" data-gallery="1" data-index="1" data-scroll="false">
+                <img src="images/web/web-siteA-02.webp" alt="リクルートサイト02">
+              </button>
+              <button class="work-gallery__thumb" data-gallery="1" data-index="2" data-scroll="false">
+                <img src="images/web/web-siteA-03.webp" alt="リクルートサイト03">
+              </button>
+              <button class="work-gallery__thumb" data-gallery="1" data-index="3" data-scroll="false">
+                <img src="images/web/web-siteA-04.webp" alt="リクルートサイト04">
+              </button>
+            </div>
+          </div>
+
+          <!-- 右：作品情報 -->
+          <div class="work-info">
+            <div class="work-info__header">
+              <p class="work-info__category">Web Design</p>
+              <h2 class="work-info__title">リクルートサイト</h2>
+            </div>
+            <p class="work-info__desc">
+              企業の魅力と働くイメージを直感的に伝える採用サイト。
+              未経験者や職業訓練修了者でも安心して応募できるよう、
+              情報設計とUIを整理し、企業と求職者をスムーズにつなぐ構成を意識しました。
+              グループワークの実習課題となり、メインのデザインと一部コーディングを担当しました。
+              スマートフォンに最適化したレスポンシブデザインで制作しています。
+
+            </p>
+            <table class="work-info__table">
+              <tr>
+                <th>Category</th>
+                <td>Web Design / Coding</td>
+              </tr>
+              <tr>
+                <th>Year</th>
+                <td>2026年</td>
+              </tr>
+              <tr>
+                <th>Client</th>
+                <td>Creative Call様</td>
+              </tr>
+
+              <tr>
+                <th>制作期間</th>
+                <td>約14日(コンセプト立案・WEB設計を含む)</td>
+              </tr>
+              <tr>
+                <th>Tool</th>
+                <td>Illustrator / Photoshop / Figma / VS Code</td>
+              </tr>
+            </table>
+          </div>
+
+        </div><!-- /.work-layout -->
+
+        <!-- 作品間の区切り線 -->
+        <hr class="work-divider">
+
+        <!-- ========================================
+             作品2：アイスクリームショップサイト
+        ======================================== -->
+        <div class="work-layout" id="work2">
+
+          <div class="work-gallery">
+            <div class="work-gallery__main">
+              <button class="work-gallery__btn work-gallery__btn--prev" data-gallery="2" aria-label="前の画像">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="15 18 9 12 15 6" />
+                </svg>
+              </button>
+
+              <div class="work-gallery__main-img" id="mainImgWrap2">
+                <a href="https://water1986.web.fc2.com/guiltycotton" target="_blank" rel="noopener"
+                  class="work-gallery__site-link" id="mainLink2">
+                  <img src="#" alt="アイスクリームショップ" id="mainImg2">
+                  <span class="work-gallery__site-overlay" id="mainOverlay2">サイトを見る <svg
+                      xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                      stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                      style="display:inline-block;vertical-align:middle;">
+                      <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                      <polyline points="15 3 21 3 21 9" />
+                      <line x1="10" y1="14" x2="21" y2="3" />
+                    </svg></span>
+                </a>
+                <span class="work-gallery__zoom-icon" id="zoomIcon2" aria-hidden="true" style="display:none;">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="11" cy="11" r="8" />
+                    <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                    <line x1="11" y1="8" x2="11" y2="14" />
+                    <line x1="8" y1="11" x2="14" y2="11" />
+                  </svg>
+                </span>
+              </div>
+
+              <button class="work-gallery__btn work-gallery__btn--next" data-gallery="2" aria-label="次の画像">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="9 18 15 12 9 6" />
+                </svg>
+              </button>
+
+            </div>
+            <div class="work-gallery__thumbs" id="thumbs2">
+              <button class="work-gallery__thumb is-active" data-gallery="2" data-index="0" data-scroll="false">
+                <img src="images/web/web-siteB-01.webp" alt="アイスクリームショップ01">
+              </button>
+              <button class="work-gallery__thumb" data-gallery="2" data-index="1" data-scroll="false">
+                <img src="images/web/web-siteB-02.webp" alt="アイスクリームショップ02">
+              </button>
+              <button class="work-gallery__thumb" data-gallery="2" data-index="2" data-scroll="false">
+                <img src="images/web/web-siteB-03.webp" alt="アイスクリームショップ03">
+              </button>
+            </div>
+          </div>
+
+          <div class="work-info">
+            <div class="work-info__header">
+              <p class="work-info__category">Web Design</p>
+              <h2 class="work-info__title">アイスクリームショップ</h2>
+            </div>
+            <p class="work-info__desc">
+              軽やかな口どけをコンセプトにしたアイスクリームブランド。
+              20代〜30代前半の女性をターゲットに、濃厚さとやさしい甘さを両立した商品イメージを表現しています。
+              ビジュアルとコピーでやさしいブランドの世界観を構築し、
+              日常に小さなご褒美を届けるデザインを目指しました。
+            </p>
+            <table class="work-info__table">
+              <tr>
+                <th>Category</th>
+                <td>Web Design / Coding / Logo Design</td>
+              </tr>
+              <tr>
+                <th>Year</th>
+                <td>2026年</td>
+              </tr>
+              <tr>
+                <th>Project</th>
+                <td>学校課題・個人制作</td>
+              </tr>
+
+              <tr>
+                <th>制作期間</th>
+                <td>約25日(コンセプト立案・ロゴデザイン・WEB設計を含む)</td>
+              </tr>
+              <tr>
+                <th>Tool</th>
+                <td>Illustrator / Photoshop / Figma / VS Code</td>
+              </tr>
+            </table>
+          </div>
+
+        </div>
+
+        <hr class="work-divider">
+
+        <!-- ========================================
+             作品3：バナーデザイン
+        ======================================== -->
+        <div class="work-layout">
+
+          <div class="work-gallery">
+            <div class="work-gallery__main">
+              <button class="work-gallery__btn work-gallery__btn--prev" data-gallery="3" aria-label="前の画像">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                  stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="15 18 9 12 15 6" />
+                </svg>
+              </button>
+              <div class="work-gallery__main-img work-gallery__main-img--zoomable" id="zoomTrigger3">
+                <img src="images/web/web-bannerA-01.webp" alt="レビューキャンペーンバナー" id="mainImg3">
+                <span class="work-gallery__zoom-icon" aria-hidden="true">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="11" cy="11" r="8" />
+                    <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                    <line x1="11" y1="8" x2="11" y2="14" />
+                    <line x1="8" y1="11" x2="14" y2="11" />
+                  </svg>
+                </span>
+              </div>
+
+              <button class="work-gallery__btn work-gallery__btn--next" data-gallery="3" aria-label="次の画像">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="9 18 15 12 9 6" />
+                </svg>
+              </button>
+            </div>
+            <!-- サムネイル 2枚 -->
+            <div class="work-gallery__thumbs work-gallery__thumbs--2col" id="thumbs3">
+              <button class="work-gallery__thumb is-active" data-gallery="3" data-index="0" data-scroll="false">
+                <img src="images/web/web-bannerA-01.webp" alt="レビューキャンペーンバナー01">
+              </button>
+              <button class="work-gallery__thumb" data-gallery="3" data-index="1" data-scroll="false">
+                <img src="images/web/web-bannerA-02.webp" alt="レビューキャンペーンバナー02">
+              </button>
+            </div>
+          </div>
+
+          <div class="work-info">
+            <div class="work-info__header">
+              <p class="work-info__category">Banner</p>
+              <h2 class="work-info__title">レビューキャンペーンバナー</h2>
+            </div>
+            <p class="work-info__desc">
+              企業実習にて制作し、楽天モールに出店する企業様に採用・実際に掲載されたバナーです。購入したユーザーのレビュー投稿を促進するキャンペーンバナーとして、ポップな配色と装飾でペット用品らしい親しみやすさを演出しました。プレゼント商品を分かりやすく配置し、ユーザーが参加メリットを直感的に理解できる構成を意識しています。楽天モール内での視認性を考慮した、メリハリのあるデザインに仕上げました。
+            </p>
+            <table class="work-info__table">
+              <tr>
+                <th>Category</th>
+                <td>Banner</td>
+              </tr>
+              <tr>
+                <th>Year</th>
+                <td>2026年</td>
+              </tr>
+              <tr>
+                <th>Client</th>
+                <td>楽天モール出店企業（ペット用品）</td>
+              </tr>
+
+              <tr>
+                <th>制作期間</th>
+                <td>約半日</td>
+              </tr>
+              <tr>
+                <th>Tool</th>
+                <td>Photoshop / Illustrator</td>
+              </tr>
+            </table>
+          </div>
+
+        </div>
+
+        <hr class="work-divider">
+
+        <!-- ========================================
+             作品4：バナーデザイン
+        ======================================== -->
+        <div class="work-layout">
+
+          <div class="work-gallery">
+            <div class="work-gallery__main">
+              <button class="work-gallery__btn work-gallery__btn--prev" data-gallery="4" aria-label="前の画像">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                  stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="15 18 9 12 15 6" />
+                </svg>
+              </button>
+              <div class="work-gallery__main-img work-gallery__main-img--zoomable" id="zoomTrigger4">
+                <img src="images/web/web-bannerB-01.webp" alt="母の日・父の日ギフト特集バナー" id="mainImg4">
+                <span class="work-gallery__zoom-icon" aria-hidden="true">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="11" cy="11" r="8" />
+                    <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                    <line x1="11" y1="8" x2="11" y2="14" />
+                    <line x1="8" y1="11" x2="14" y2="11" />
+                  </svg>
+                </span>
+              </div>
+              <button class="work-gallery__btn work-gallery__btn--next" data-gallery="4" aria-label="次の画像">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                  stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="9 18 15 12 9 6" />
+                </svg>
+              </button>
+            </div>
+            <!-- サムネイル 2枚 -->
+            <div class="work-gallery__thumbs work-gallery__thumbs--2col" id="thumbs4">
+              <button class="work-gallery__thumb is-active" data-gallery="4" data-index="0">
+                <img src="images/web/web-bannerB-01.webp" alt="母の日・父の日ギフト特集バナー01">
+              </button>
+              <button class="work-gallery__thumb" data-gallery="4" data-index="1">
+                <img src="images/web/web-bannerB-02.webp" alt="母の日・父の日ギフト特集バナー02">
+              </button>
+            </div>
+          </div>
+
+          <div class="work-info">
+            <div class="work-info__header">
+              <p class="work-info__category">Banner</p>
+              <h2 class="work-info__title">母の日・父の日ギフト特集バナー</h2>
+            </div>
+            <p class="work-info__desc">
+              こちらのバナーも企業実習にて制作し、楽天モールに出店する企業様に採用・実際に掲載されたバナーです。母の日・父の日ギフト特集として、家族の温もりと特別感を伝えるビジュアルを目指しました。中央に大きくタイトルテキストを配置し、花のイラストで華やかさを演出することで、ギフトシーズンらしい明るい雰囲気に仕上げています。ポイント特典や価格訴求を目立たせることでユーザーの購買意欲を高める構成を意識しています。
+            </p>
+            <table class="work-info__table">
+              <tr>
+                <th>Category</th>
+                <td>Banner</td>
+              </tr>
+              <tr>
+                <th>Year</th>
+                <td>2026年</td>
+              </tr>
+              <tr>
+                <th>Client</th>
+                <td>楽天モール出店企業（オリジナルギフト商品）</td>
+              </tr>
+
+              <tr>
+                <th>制作期間</th>
+                <td>約半日</td>
+              </tr>
+              <tr>
+                <th>Tool</th>
+                <td>Photoshop / Illustrator</td>
+              </tr>
+            </table>
+          </div>
+
+        </div>
+
+        <hr class="work-divider">
+
+        <!-- ========================================
+             作品5：SNS広告バナー（いちごフラペチーノ）
+        ======================================== -->
+        <div class="work-layout">
+
+          <div class="work-gallery">
+            <!-- ボタンなし・サムネイルなし -->
+            <div class="work-gallery__main work-gallery__main--single">
+              <div class="work-gallery__main-img work-gallery__main-img--zoomable" id="zoomTrigger5">
+                <img src="images/web/web-bannerC-01.webp" alt="SNS広告バナー" id="mainImg5">
+                <span class="work-gallery__zoom-icon" aria-hidden="true">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="11" cy="11" r="8" />
+                    <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                    <line x1="11" y1="8" x2="11" y2="14" />
+                    <line x1="8" y1="11" x2="14" y2="11" />
+                  </svg>
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <div class="work-info">
+            <div class="work-info__header">
+              <p class="work-info__category">Banner</p>
+              <h2 class="work-info__title">SNS広告バナー</h2>
+            </div>
+            <p class="work-info__desc">
+              学校の授業課題として制作したSNS広告用バナーです。ストロベリーフラペチーノのフレッシュさと甘さが一目で伝わるビジュアルを目指しました。赤を基調に、いちごやスプラッシュ表現でみずみずしさと季節感を演出しています。商品をメインに配置し、背景の大胆なタイポグラフィで視線を引きつけながら訴求力を高めています。
+            </p>
+            <table class="work-info__table">
+              <tr>
+                <th>Category</th>
+                <td>Banner</td>
+              </tr>
+              <tr>
+                <th>Year</th>
+                <td>2026年</td>
+              </tr>
+              <tr>
+                <th>Project</th>
+                <td>学校課題</td>
+              </tr>
+
+              <tr>
+                <th>制作期間</th>
+                <td>約半日</td>
+              </tr>
+              <tr>
+                <th>Tool</th>
+                <td>Photoshop</td>
+              </tr>
+            </table>
+          </div>
+
+        </div>
+
+        <!-- Back to List -->
+        <nav class="work-nav">
+          <a href="index.html#works" class="work-nav__prev">
+            <span class="work-nav__arrow">&#8592;</span>
+            <span class="work-nav__label">PREV</span>
+          </a>
+          <a href="index.html#works" class="work-nav__back">Back to List</a>
+          <a href="works-sign.html" class="work-nav__next">
+            <span class="work-nav__label">NEXT</span>
+            <span class="work-nav__arrow">&#8594;</span>
+          </a>
+        </nav>
+
+      </div>
+    </article>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="inner">
+      <a href="index.html" class="footer__logo" style="text-decoration:none;color:inherit;">MIZUTANI MAKI</a>
+      <p class="footer__copy">&copy; 2026 MAKI MIZUTANI. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ライトボックス（作品1） -->
+  <div class="lightbox" id="lightbox1" role="dialog" aria-modal="true" aria-label="拡大表示">
+    <button class="lightbox__close" id="lightboxClose1" aria-label="閉じる">&times;</button>
+    <div class="lightbox__content">
+      <div class="lightbox__img-wrap">
+        <button class="lightbox__btn lightbox__btn--prev" id="lightboxPrev1" aria-label="前の画像">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+            stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="15 18 9 12 15 6" />
+          </svg>
+        </button>
+        <img src="#" alt="拡大画像" id="lightboxImg1">
+        <button class="lightbox__btn lightbox__btn--next" id="lightboxNext1" aria-label="次の画像">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+            stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="9 18 15 12 9 6" />
+          </svg>
+        </button>
+      </div>
+      <p class="lightbox__caption" id="lightboxCaption1">ここにテキストが入ります</p>
+    </div>
+  </div>
+
+  <!-- ライトボックス（作品2） -->
+  <div class="lightbox" id="lightbox2" role="dialog" aria-modal="true" aria-label="拡大表示">
+    <button class="lightbox__close" id="lightboxClose2" aria-label="閉じる">&times;</button>
+    <div class="lightbox__content">
+      <div class="lightbox__img-wrap">
+        <button class="lightbox__btn lightbox__btn--prev" id="lightboxPrev2" aria-label="前の画像">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+            stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="15 18 9 12 15 6" />
+          </svg>
+        </button>
+        <img src="#" alt="拡大画像" id="lightboxImg2">
+        <button class="lightbox__btn lightbox__btn--next" id="lightboxNext2" aria-label="次の画像">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+            stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="9 18 15 12 9 6" />
+          </svg>
+        </button>
+      </div>
+      <p class="lightbox__caption" id="lightboxCaption2">ここにテキストが入ります</p>
+    </div>
+  </div>
+
+  <!-- ライトボックス（作品3） -->
+  <div class="lightbox" id="lightbox3" role="dialog" aria-modal="true" aria-label="拡大表示">
+    <button class="lightbox__close" id="lightboxClose3" aria-label="閉じる">&times;</button>
+    <div class="lightbox__content">
+      <div class="lightbox__img-wrap">
+        <button class="lightbox__btn lightbox__btn--prev" id="lightboxPrev3" aria-label="前の画像">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+            stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="15 18 9 12 15 6" />
+          </svg>
+        </button>
+        <img src="#" alt="拡大画像" id="lightboxImg3">
+        <button class="lightbox__btn lightbox__btn--next" id="lightboxNext3" aria-label="次の画像">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+            stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="9 18 15 12 9 6" />
+          </svg>
+        </button>
+      </div>
+      <p class="lightbox__caption" id="lightboxCaption3">ここにテキストが入ります</p>
+    </div>
+  </div>
+
+  <!-- ライトボックス（作品4） -->
+  <div class="lightbox" id="lightbox4" role="dialog" aria-modal="true" aria-label="拡大表示">
+    <button class="lightbox__close" id="lightboxClose4" aria-label="閉じる">&times;</button>
+    <div class="lightbox__content">
+      <div class="lightbox__img-wrap">
+        <button class="lightbox__btn lightbox__btn--prev" id="lightboxPrev4" aria-label="前の画像">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+            stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="15 18 9 12 15 6" />
+          </svg>
+        </button>
+        <img src="#" alt="拡大画像" id="lightboxImg4">
+        <button class="lightbox__btn lightbox__btn--next" id="lightboxNext4" aria-label="次の画像">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+            stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="9 18 15 12 9 6" />
+          </svg>
+        </button>
+      </div>
+      <p class="lightbox__caption" id="lightboxCaption4"></p>
+    </div>
+  </div>
+
+  <!-- ライトボックス（作品5） -->
+  <div class="lightbox" id="lightbox5" role="dialog" aria-modal="true" aria-label="拡大表示">
+    <button class="lightbox__close" id="lightboxClose5" aria-label="閉じる">&times;</button>
+    <div class="lightbox__content">
+      <div class="lightbox__img-wrap">
+        <img src="#" alt="拡大画像" id="lightboxImg5">
+      </div>
+      <p class="lightbox__caption" id="lightboxCaption5">いちごフラペチーノ・SNS広告バナー</p>
+    </div>
+  </div>
+
+  <script src="js/main.js" defer></script>
+  <script src="js/works-web.js" defer></script>
+</body>
+
+</html>
