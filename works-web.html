@@ -670,6 +670,28 @@
 
   <script src="js/main.js" defer></script>
   <script src="js/works-web.js" defer></script>
+
+  <!-- 外部リンククリック計測 -->
+  <script>
+  document.addEventListener('DOMContentLoaded', function () {
+    var currentHost = window.location.hostname;
+
+    document.querySelectorAll('a[href^="https://"], a[href^="http://"]').forEach(function (link) {
+      try {
+        var linkHost = new URL(link.href).hostname;
+        if (linkHost !== currentHost) {
+          link.addEventListener('click', function () {
+            gtag('event', 'click_external_link', {
+              link_url: this.href,
+              link_text: this.textContent.trim().substring(0, 50),
+              page_location: window.location.href
+            });
+          });
+        }
+      } catch (e) {}
+    });
+  });
+  </script>
 </body>
 
 </html>
